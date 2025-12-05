@@ -1,0 +1,28 @@
+import { Gamepad2 } from "lucide-react";
+
+const Footer = () => {
+  return (
+    <footer className="py-8 border-t border-border/50">
+      <div className="container mx-auto px-4">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+          {/* Logo */}
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-primary to-accent flex items-center justify-center">
+              <Gamepad2 className="w-5 h-5 text-primary-foreground" />
+            </div>
+            <span className="font-display font-bold text-foreground">
+              THEO <span className="text-gradient">MOD HUB</span>
+            </span>
+          </div>
+
+          {/* Copyright */}
+          <p className="text-muted-foreground text-sm">
+            © {new Date().getFullYear()} Theo Mod Hub. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;
